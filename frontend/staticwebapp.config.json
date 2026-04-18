@@ -1,0 +1,15 @@
+{
+  "routes": [
+    {
+      "route": "/go/*",
+      "rewrite": "/api/go/*"
+    }
+  ],
+  "navigationFallback": {
+    "rewrite": "/index.html",
+    "exclude": ["/api/*", "/go/*"]
+  },
+  "mimeTypes": {
+    ".json": "text/json"
+  }
+}
